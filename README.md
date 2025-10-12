@@ -56,13 +56,16 @@ The project is organized as follows:
 ```
 
 ├── artifacts/
-│   ├── banglore\_home\_prices\_model.pickle  \# Serialized ML model
+│   ├── BGP_regression.pkl  \# Serialized ML model
 │   └── columns.json                       \# Model column information
+├── NoteBook_/
+│   ├── Bengaluru_House_price_prediction.ipynb \# Jupyter Notebook with all steps
+├── Dataset/
+    ├── Bengaluru_House_Data.csv               \# The raw dataset
 ├── .gitignore                             \# Files to ignore for Git
-├── Bengaluru\_House\_Data.csv               \# The raw dataset
-├── Bengaluru\_House\_price\_prediction.ipynb \# Jupyter Notebook with all steps
 ├── README.md                              \# Project documentation (this file)
 ├── app.py                                 \# Gradio application script
+├── utils.py             \# Loading Utils
 └── requirements.txt                       \# Python dependencies
 
 ````
