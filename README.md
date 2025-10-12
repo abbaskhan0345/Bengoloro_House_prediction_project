@@ -16,7 +16,7 @@ You can try out the live application here:
 
 ### Application Preview
 ![Bengaluru House Price Prediction App](https://raw.githubusercontent.com/abbaskhan0345/Bengoloro_House_prediction_project/main/app_screenshot.png)
-*(**Note**: I recommend taking a fresh screenshot of your Gradio app and naming it `app_screenshot.png` in your repository's root directory.)*
+
 
 ---
 
